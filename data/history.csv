@@ -1,0 +1,210 @@
+date,model_id,catalog_id,name,provider,status,unified_chat,input_credits,output_credits,context_words,cutoff_date,released_at,deprecation_date,output_input_ratio
+2026-08-30,claude-sonnet-4-5-20250929,claude-sonnet-4-5-20250929,Claude 4.5 Sonnet - Anthropic,,ACTIVE,true,6003,30015,266667,January 2025,,,5.00
+2026-08-30,deepseek-chat,deepseek-chat,DeepSeek V3.2 Chat,,ACTIVE,true,560,840,170667,December 2024,,,1.50
+2026-08-30,deepseek-reasoner,deepseek-reasoner,DeepSeek V3.2 Reasoner,,ACTIVE,true,560,840,170667,December 2024,,,1.50
+2026-08-30,deepseek-v4-flash,deepseek-v4-flash,DeepSeek V4 Flash,,ACTIVE,true,280,560,1333333,Unknown,,,2.00
+2026-08-30,gemini-2.5-flash,gemini-2.5-flash,Gemini 2.5 Flash - GoogleAI,,ACTIVE,true,600,5003,1333333,June 2025,,,8.34
+2026-08-30,gemini-2.5-pro,gemini-2.5-pro,Gemini 2.5 Pro - GoogleAI,,ACTIVE,true,2501,20010,1333333,June 2025,,,8.00
+2026-08-30,gemini-3.5-flash,gemini-3.5-flash,Gemini 3.5 Flash - GoogleAI,,ACTIVE,true,3002,18009,1398101,January 2025,,,6.00
+2026-08-30,gpt-3.5-turbo,gpt-3.5-turbo,GPT-3.5 - OpenAI,,ACTIVE,true,1001,3002,21847,September 2021,,,3.00
+2026-08-30,gpt-4-turbo,gpt-4-turbo,GPT-4 Turbo - OpenAI,,ACTIVE,true,20010,60030,170667,December 2023,,,3.00
+2026-08-30,gpt-4.1-nano,gpt-4.1-nano,GPT-4.1 nano - OpenAI,,ACTIVE,true,200,800,1396768,Jun 2024,,,4.00
+2026-08-30,grok-3,grok-3,xAI - Grok 3,,ACTIVE,true,6003,30015,174763,November 2024,,,5.00
+2026-08-30,grok-3-mini,grok-3-mini,xAI - Grok 3 Mini,,ACTIVE,true,600,1001,174763,November 2024,,,1.67
+2026-08-30,grok-4-0709,grok-4-0709,xAI - Grok 4,,ACTIVE,true,6003,30015,341333,January 2025,,,5.00
+2026-08-30,grok-4-fast-non-reasoning,grok-4-fast-non-reasoning,xAI - Grok 4 Fast Non-Reasoning,,ACTIVE,true,400,1001,2666667,November 2024,,,2.50
+2026-08-30,grok-4-fast-reasoning,grok-4-fast-reasoning,xAI - Grok 4 Fast Reasoning,,ACTIVE,true,400,1001,2666667,November 2024,,,2.50
+2026-08-30,meta/llama-2-70b-chat,meta/llama-2-70b-chat,LLaMA 2 70b - MetaAI,,ACTIVE,true,1301,5503,5461,December 2023,,,4.23
+2026-08-30,o3-mini,o3-mini,GPT-o3 Mini - OpenAI,,ACTIVE,true,2201,8804,266667,October 2023,,,4.00
+2026-08-30,qwen-vl-max,qwen-vl-max,Qwen VL Max - Alibaba Cloud,,ACTIVE,true,1601,6403,174763,Unknown,,,4.00
+2026-08-30,qwen-vl-plus,qwen-vl-plus,Qwen VL Plus - Alibaba Cloud,,ACTIVE,true,420,1261,174763,Unknown,,,3.00
+2026-08-30,qwen3-8b,qwen3-8b,Qwen3 8B,,ACTIVE,true,200,300,349525,March 2026,,,1.50
+2026-08-30,qwen3-max,qwen3-max,Qwen3 Max - Alibaba Cloud,,ACTIVE,true,6003,30015,349525,Unknown,,,5.00
+2026-08-30,qwen3-vl-8b-thinking,qwen3-vl-8b-thinking,Qwen3 VL 8B Thinking,,ACTIVE,true,200,300,349525,March 2026,,,1.50
+2026-08-30,qwen3-vl-flash,qwen3-vl-flash,Qwen3 VL Flash - Alibaba Cloud,,ACTIVE,true,240,1921,349525,Unknown,,,8.00
+2026-08-30,qwen3-vl-plus,qwen3-vl-plus,Qwen3 VL Plus - Alibaba Cloud,,ACTIVE,true,1201,9605,349525,Unknown,,,8.00
+2026-08-30,qwen3.6-max-preview,qwen3.6-max-preview,Qwen 3.6 Max Preview - Alibaba Cloud,,ACTIVE,true,2601,15608,341333,Unknown,,,6.00
+2026-08-30,qwen-flash,qwen-flash,Qwen Flash - Alibaba Cloud,alibaba,ACTIVE,true,500,4002,1333333,Unknown,,,8.00
+2026-08-30,qwen-max,qwen-max,Qwen Max - Alibaba Cloud,alibaba,ACTIVE,true,3202,12806,43691,Unknown,,,4.00
+2026-08-30,qwen-plus,qwen-plus,Qwen Plus - Alibaba Cloud,alibaba,ACTIVE,true,800,2401,170667,Unknown,,,3.00
+2026-08-30,qwen3.6-flash,qwen3.6-flash,Qwen 3.6 Flash - Alibaba Cloud,alibaba,ACTIVE,true,500,3002,1333333,Unknown,,,6.00
+2026-08-30,qwen3.6-plus,qwen3.6-plus,Qwen 3.6 Plus - Alibaba Cloud,alibaba,ACTIVE,true,1001,6003,1333333,Unknown,,,6.00
+2026-08-30,qwen3.7-flash,qwen3.7-flash,Qwen 3.7 Flash - Alibaba Cloud,alibaba,ACTIVE,true,60,260,1333333,Unknown,,,4.33
+2026-08-30,qwen3.7-max,qwen3.7-max,Qwen 3.7 Max - Alibaba Cloud,alibaba,ACTIVE,true,5003,15008,1333333,Unknown,,,3.00
+2026-08-30,qwen3.7-plus,qwen3.7-plus,Qwen 3.7 Plus - Alibaba Cloud,alibaba,ACTIVE,true,800,3202,1333333,Unknown,,,4.00
+2026-08-30,claude-fable-5,claude-fable-5,Claude 5 Fable - Anthropic,aws-bedrock,ACTIVE,true,20010,100050,1333333,Jan 2026,,,5.00
+2026-08-30,claude-haiku-4-5-20251001,claude-haiku-4-5-20251001,Claude 4.5 Haiku - Anthropic,aws-bedrock,ACTIVE,true,2001,10005,266667,February 2025,,,5.00
+2026-08-30,claude-opus-4-5-20251101,claude-opus-4-5-20251101,Claude 4.5 Opus - Anthropic,aws-bedrock,ACTIVE,true,10005,50025,266667,Aug 2025,,,5.00
+2026-08-30,claude-opus-4-6,claude-opus-4-6,Claude 4.6 Opus - Anthropic,aws-bedrock,ACTIVE,true,10005,50025,1333333,Mar 2026,,,5.00
+2026-08-30,claude-opus-4-7,claude-opus-4-7,Claude 4.7 Opus - Anthropic,aws-bedrock,ACTIVE,true,10005,50025,1333333,Jan 2026,,,5.00
+2026-08-30,claude-opus-4-8,claude-opus-4-8,Claude 4.8 Opus - Anthropic,aws-bedrock,ACTIVE,true,10005,50025,1333333,Jan 2026,,,5.00
+2026-08-30,claude-opus-5,claude-opus-5,Claude 5 Opus - Anthropic,aws-bedrock,ACTIVE,true,10005,50025,1333333,May 2026,,,5.00
+2026-08-30,claude-sonnet-4-6,claude-sonnet-4-6,Claude 4.6 Sonnet - Anthropic,aws-bedrock,ACTIVE,true,6003,30015,1333333,Mar 2026,,,5.00
+2026-08-30,claude-sonnet-5,claude-sonnet-5,Claude 5 Sonnet - Anthropic,aws-bedrock,ACTIVE,true,6003,30015,1333333,Jan 2026,,,5.00
+2026-08-30,command-r-08-2024,command-r-08-2024,Command R - Cohere,cohere,ACTIVE,true,300,1201,5333,June 2024,,,4.00
+2026-08-30,deepseek-v4-pro,deepseek-v4-pro,DeepSeek V4 Pro,deepseek,ACTIVE,true,870,1741,1333333,Unknown,,,2.00
+2026-08-30,gemini-3-flash-preview,gemini-3-flash-preview,Gemini 3 Flash - GoogleAI,googleai,ACTIVE,true,1001,6003,1398101,January 2025,,,6.00
+2026-08-30,gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite-preview,Gemini 3.1 Flash Lite - GoogleAI,googleai,ACTIVE,true,500,3002,1398101,January 2025,,,6.00
+2026-08-30,gemini-3.1-pro-preview,gemini-3.1-pro-preview,Gemini 3.1 Pro - GoogleAI,googleai,ACTIVE,true,4002,24012,1398101,January 2025,,,6.00
+2026-08-30,magistral-medium-latest,magistral-medium-latest,Magistral Medium 1.2 - MistralAI,mistralai,ACTIVE,true,4002,10005,170667,Unknown,,,2.50
+2026-08-30,magistral-small-latest,magistral-small-latest,Magistral Small 1.2 - MistralAI,mistralai,ACTIVE,true,1001,3002,170667,Unknown,,,3.00
+2026-08-30,ministral-14b-latest,ministral-14b-latest,Ministral 14B Latest - MistralAI,mistralai,ACTIVE,true,400,400,341333,December 2025,,,1.00
+2026-08-30,mistral-large-latest,mistral-large-latest,Mistral Large 2 - MistralAI,mistralai,ACTIVE,true,4002,12006,170667,Unknown,,,3.00
+2026-08-30,mistral-medium-latest,mistral-medium-latest,Mistral Medium 3.1 - MistralAI,mistralai,ACTIVE,true,800,4002,170667,Unknown,,,5.00
+2026-08-30,mistral-small-latest,mistral-small-latest,Mistral Small - MistralAI,mistralai,ACTIVE,true,200,600,42667,Unknown,,,3.00
+2026-08-30,open-mistral-nemo,open-mistral-nemo,Mistral Open Nemo - MistralAI,mistralai,ACTIVE,true,300,300,170667,Unknown,,,1.00
+2026-08-30,gpt-4.1,gpt-4.1,GPT-4.1 - OpenAI,openai,ACTIVE,true,4002,16008,1396768,Jun 2024,,,4.00
+2026-08-30,gpt-4.1-mini,gpt-4.1-mini,GPT-4.1 mini - OpenAI,openai,ACTIVE,true,800,3202,1396768,Jun 2024,,,4.00
+2026-08-30,gpt-4o,gpt-4o,GPT-4o - OpenAI,openai,ACTIVE,true,5003,20010,170667,October 2023,,,4.00
+2026-08-30,gpt-4o-mini,gpt-4o-mini,GPT-4o Mini - OpenAI,openai,ACTIVE,true,300,1201,170667,October 2023,,,4.00
+2026-08-30,gpt-5,gpt-5,GPT-5 - OpenAI,openai,ACTIVE,true,2501,20010,533333,September 2024,,,8.00
+2026-08-30,gpt-5-mini,gpt-5-mini,GPT-5 Mini - OpenAI,openai,ACTIVE,true,500,4002,533333,May 2024,,,8.00
+2026-08-30,gpt-5-nano,gpt-5-nano,GPT-5 Nano - OpenAI,openai,ACTIVE,true,100,800,533333,May 2024,,,8.00
+2026-08-30,gpt-5.1,gpt-5.1,GPT-5.1 - OpenAI,openai,ACTIVE,true,2501,20010,533333,Sep 2024,,,8.00
+2026-08-30,gpt-5.2,gpt-5.2,GPT-5.2 - OpenAI,openai,ACTIVE,true,3502,28014,533333,Aug 2025,,,8.00
+2026-08-30,gpt-5.2-pro,gpt-5.2-pro,GPT-5.2 Pro - OpenAI,openai,ACTIVE,true,42021,336168,533333,Aug 2025,,,8.00
+2026-08-30,gpt-5.3-codex,gpt-5.3-codex,GPT-5.3 Codex - OpenAI,openai,ACTIVE,true,3502,28014,533333,Aug 2025,,,8.00
+2026-08-30,gpt-5.4,gpt-5.4,GPT-5.4 - OpenAI,openai,ACTIVE,true,5003,30015,1400000,Aug 2025,,,6.00
+2026-08-30,gpt-5.4-mini,gpt-5.4-mini,GPT-5.4 Mini - OpenAI,openai,ACTIVE,true,1501,9005,533333,Aug 2025,,,6.00
+2026-08-30,gpt-5.4-nano,gpt-5.4-nano,GPT-5.4 Nano - OpenAI,openai,ACTIVE,true,400,2501,533333,Aug 2025,,,6.25
+2026-08-30,gpt-5.4-pro,gpt-5.4-pro,GPT-5.4 Pro - OpenAI,openai,ACTIVE,true,60030,360180,1400000,Aug 2025,,,6.00
+2026-08-30,gpt-5.5,gpt-5.5,GPT-5.5 - OpenAI,openai,ACTIVE,true,10005,60030,1400000,Dec 2025,,,6.00
+2026-08-30,gpt-5.5-pro,gpt-5.5-pro,GPT-5.5 Pro - OpenAI,openai,ACTIVE,true,60030,360180,1400000,Dec 2025,,,6.00
+2026-08-30,gpt-5.6-luna,gpt-5.6-luna,GPT-5.6 Luna - OpenAI,openai,ACTIVE,true,2001,12006,1400000,Feb 2026,,,6.00
+2026-08-30,gpt-5.6-sol,gpt-5.6-sol,GPT-5.6 Sol - OpenAI,openai,ACTIVE,true,10005,60030,1400000,Feb 2026,,,6.00
+2026-08-30,gpt-5.6-terra,gpt-5.6-terra,GPT-5.6 Terra - OpenAI,openai,ACTIVE,true,5003,30015,1400000,Feb 2026,,,6.00
+2026-08-30,o3,o3,o3 - OpenAI,openai,ACTIVE,true,4002,16008,266667,Unknown,,,4.00
+2026-08-30,o3-pro,o3-pro,o3 Pro - OpenAI,openai,ACTIVE,true,40020,160080,266667,Jun 2024,,,4.00
+2026-08-30,sonar,sonar,Perplexity,perplexity,ACTIVE,true,2001,2001,170667,November 2023,,,1.00
+2026-08-30,sonar-deep-research,sonar-deep-research,Perplexity [deep research],perplexity,ACTIVE,true,4002,16008,170667,November 2024,,,4.00
+2026-08-30,sonar-pro,sonar-pro,Perplexity [pro],perplexity,ACTIVE,true,6003,30015,266667,November 2023,,,5.00
+2026-08-30,sonar-reasoning-pro,sonar-reasoning-pro,Perplexity [reasoning pro],perplexity,ACTIVE,true,4002,16008,170667,November 2023,,,4.00
+2026-08-30,meta/llama-4-maverick-instruct,meta/llama-4-maverick-instruct,LLaMA 4 Maverick Instruct - MetaAI,replicate,ACTIVE,true,1901,500,1333333,December 2023,,,0.26
+2026-08-30,meta/llama-4-scout-instruct,meta/llama-4-scout-instruct,LLaMA 4 Scout Instruct - MetaAI,replicate,ACTIVE,true,1301,340,13333333,December 2023,,,0.26
+2026-08-30,meta/meta-llama-3-70b-instruct,meta/meta-llama-3-70b-instruct,LLaMA 3 70b - MetaAI,replicate,ACTIVE,true,1301,5503,10667,March 2023,,,4.23
+2026-08-30,openai/gpt-oss-120b,openai/gpt-oss-120b,GPT OSS 120b - OpenAI,replicate,ACTIVE,true,360,1441,174763,Jun 2024,,,4.00
+2026-08-30,openai/gpt-oss-20b,openai/gpt-oss-20b,GPT OSS 20b - OpenAI,replicate,ACTIVE,true,180,720,174763,Jun 2024,,,4.00
+2026-08-30,grok-4.3,grok-4.3,xAI - Grok 4.3,xai,ACTIVE,true,2501,5003,1333333,Unknown,,,2.00
+2026-08-30,grok-4.5,grok-4.5,xAI - Grok 4.5,xai,ACTIVE,true,4002,12006,666667,Unknown,,,3.00
+2026-08-30,glm-5,glm-5,GLM-5 - Z.AI,zai,ACTIVE,true,2001,6403,266667,Unknown,,,3.20
+2026-08-30,glm-5.1,glm-5.1,GLM-5.1 - Z.AI,zai,ACTIVE,true,2801,8804,266667,Unknown,,,3.14
+2026-08-30,glm-5.2,glm-5.2,GLM-5.2 - Z.AI,zai,ACTIVE,true,2801,8804,1333333,Unknown,,,3.14
+2026-11-24,qwen-flash,qwen-flash,Qwen Flash - Alibaba Cloud,alibaba,ACTIVE,true,500,4002,1333333,Unknown,,,8.00
+2026-11-24,qwen-max,qwen-max,Qwen Max - Alibaba Cloud,alibaba,ACTIVE,true,3202,12806,43691,Unknown,,,4.00
+2026-11-24,qwen-plus,qwen-plus,Qwen Plus - Alibaba Cloud,alibaba,ACTIVE,true,800,2401,170667,Unknown,,,3.00
+2026-11-24,qwen3-coder-flash,qwen3-coder-flash,Qwen3 Coder Flash - Alibaba Cloud,alibaba,ACTIVE,false,1201,12006,1333333,Unknown,,,10.00
+2026-11-24,qwen3-coder-plus,qwen3-coder-plus,Qwen3 Coder Plus - Alibaba Cloud,alibaba,ACTIVE,false,3202,19210,1333333,Unknown,,,6.00
+2026-11-24,qwen3.6-flash,qwen3.6-flash,Qwen 3.6 Flash - Alibaba Cloud,alibaba,ACTIVE,true,500,3002,1333333,Unknown,,,6.00
+2026-11-24,qwen3.6-plus,qwen3.6-plus,Qwen 3.6 Plus - Alibaba Cloud,alibaba,ACTIVE,true,1001,6003,1333333,Unknown,,,6.00
+2026-11-24,qwen3.7-flash,qwen3.7-flash,Qwen 3.7 Flash - Alibaba Cloud,alibaba,ACTIVE,true,60,260,1333333,Unknown,,,4.33
+2026-11-24,qwen3.7-max,qwen3.7-max,Qwen 3.7 Max - Alibaba Cloud,alibaba,ACTIVE,true,5003,15008,1333333,Unknown,,,3.00
+2026-11-24,qwen3.7-plus,qwen3.7-plus,Qwen 3.7 Plus - Alibaba Cloud,alibaba,ACTIVE,true,800,3202,1333333,Unknown,,,4.00
+2026-11-24,qwen3.8-flash,qwen3.8-flash,Qwen3.8 Flash - Alibaba Cloud,alibaba,ACTIVE,true,300,940,1333333,N/A,2026-10-12,,3.13
+2026-11-24,qwen3.8-max,qwen3.8-max,Qwen3.8 Max - Alibaba Cloud,alibaba,ACTIVE,true,4002,12006,1333333,N/A,2026-10-12,,3.00
+2026-11-24,qwen4-max,qwen4-max,Qwen4 Max - Alibaba Cloud,alibaba,ACTIVE,true,3002,9005,1333333,N/A,2026-11-19,,3.00
+2026-11-24,claude-fable-5,us.anthropic.claude-fable-5,Claude 5 Fable - AWS Bedrock US,aws-bedrock,ACTIVE,true,22011,110055,1333333,Jan 2026,,,5.00
+2026-11-24,claude-fable-5-1,us.anthropic.claude-fable-5-1,Claude 5.1 Fable - AWS Bedrock US,aws-bedrock,ACTIVE,true,22011,110055,1333333,Jun 2026,,,5.00
+2026-11-24,claude-fable-5-2,us.anthropic.claude-fable-5-2,Claude 5.2 Fable - AWS Bedrock US,aws-bedrock,ACTIVE,true,17609,88044,1333333,Jun 2026,2026-11-16,,5.00
+2026-11-24,claude-haiku-4-5-20251001,us.anthropic.claude-haiku-4-5-20251001-v1:0,Claude 4.5 Haiku - AWS Bedrock US,aws-bedrock,ACTIVE,true,2201,11006,266667,Feb 2025,,,5.00
+2026-11-24,claude-haiku-5-5,us.anthropic.claude-haiku-5-5,Claude 5.5 Haiku - AWS Bedrock US,aws-bedrock,ACTIVE,true,220,1101,1333333,Jun 2026,2026-10-12,,5.00
+2026-11-24,claude-opus-4-5-20251101,us.anthropic.claude-opus-4-5-20251101-v1:0,Claude 4.5 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,11006,55028,266667,Mar 2025,,,5.00
+2026-11-24,claude-opus-4-6,us.anthropic.claude-opus-4-6-v1,Claude 4.6 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,11006,55028,1333333,May 2025,,,5.00
+2026-11-24,claude-opus-4-7,us.anthropic.claude-opus-4-7,Claude 4.7 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,11006,55028,1333333,Jan 2026,,,5.00
+2026-11-24,claude-opus-4-8,us.anthropic.claude-opus-4-8,Claude 4.8 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,11006,55028,1333333,Jan 2026,,,5.00
+2026-11-24,claude-opus-5,us.anthropic.claude-opus-5,Claude 5 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,11006,55028,1333333,May 2026,,,5.00
+2026-11-24,claude-opus-5-5,us.anthropic.claude-opus-5-5,Claude 5.5 Opus - AWS Bedrock US,aws-bedrock,ACTIVE,true,8804,44022,1333333,Jun 2026,,,5.00
+2026-11-24,claude-sonnet-4-6,us.anthropic.claude-sonnet-4-6,Claude 4.6 Sonnet - AWS Bedrock US,aws-bedrock,ACTIVE,true,6603,33017,1333333,Aug 2025,,,5.00
+2026-11-24,claude-sonnet-5,us.anthropic.claude-sonnet-5,Claude 5 Sonnet - AWS Bedrock US,aws-bedrock,ACTIVE,true,4402,22011,1333333,Jan 2026,,,5.00
+2026-11-24,claude-sonnet-5-5,us.anthropic.claude-sonnet-5-5,Claude 5.5 Sonnet - AWS Bedrock US,aws-bedrock,ACTIVE,true,4402,22011,1333333,Jun 2026,,,5.00
+2026-11-24,command-a-plus-05-2026,command-a-plus-05-2026,Command A+ - Cohere,cohere,ACTIVE,true,600,3002,170667,2025-04-01,,,5.00
+2026-11-24,command-r-08-2024,command-r-08-2024,Command R - Cohere,cohere,ACTIVE,true,300,1201,5333,June 2024,,,4.00
+2026-11-24,deepseek-flash,deepseek-flash,DeepSeek V4.1 Flash,deepseek,ACTIVE,true,600,2401,1333333,Unknown,,,4.00
+2026-11-24,deepseek-v4-pro,deepseek-v4-pro,DeepSeek V4 Pro,deepseek,ACTIVE,true,2641,7924,1333333,Unknown,,,3.00
+2026-11-24,gemini-3-flash-preview,gemini-3-flash-preview,Gemini 3 Flash - GoogleAI,googleai,ACTIVE,true,1001,6003,1398101,January 2025,,,6.00
+2026-11-24,gemini-3-pro-image-preview,gemini-3-pro-image-preview,Gemini 3 Pro Image Preview - GoogleAI,googleai,ACTIVE,false,4002,24012,87381,January 2025,,,6.00
+2026-11-24,gemini-3.1-flash-image-preview,gemini-3.1-flash-image-preview,Gemini 3.1 Flash Image (Nano Banana 2) - GoogleAI,googleai,ACTIVE,false,1001,6003,87381,January 2025,,,6.00
+2026-11-24,gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite-preview,Gemini 3.1 Flash Lite - GoogleAI,googleai,ACTIVE,true,500,3002,1398101,January 2025,,,6.00
+2026-11-24,gemini-3.1-pro-preview,gemini-3.1-pro-preview,Gemini 3.1 Pro - GoogleAI,googleai,ACTIVE,true,4002,24012,1398101,January 2025,,,6.00
+2026-11-24,gemini-3.6-flash,gemini-3.6-flash,Gemini 3.6 Flash - GoogleAI,googleai,ACTIVE,true,3002,15008,1398101,March 2026,,,5.00
+2026-11-24,gemini-3.8-flash,gemini-3.8-flash,Gemini 3.8 Flash - GoogleAI,googleai,ACTIVE,true,3002,15008,1398101,March 2026,,,5.00
+2026-11-24,gemini-4-argon,gemini-4-argon,Gemini 4 Argon - GoogleAI,googleai,ACTIVE,true,8004,40020,1398101,March 2026,2026-10-15,,5.00
+2026-11-24,gemini-4-carbon,gemini-4-carbon,Gemini 4 Carbon - GoogleAI,googleai,ACTIVE,true,8004,40020,1398101,March 2026,2026-11-16,,5.00
+2026-11-24,gemini-4-hydrogen,gemini-4-hydrogen,Gemini 4 Hydrogen - GoogleAI,googleai,ACTIVE,true,3002,15008,1398101,March 2026,2026-11-16,,5.00
+2026-11-24,gemini-4-neon,gemini-4-neon,Gemini 4 Neon - GoogleAI,googleai,ACTIVE,true,6003,30015,1398101,N/A,2026-11-20,,5.00
+2026-11-24,magistral-medium-latest,magistral-medium-latest,Magistral Medium 1.2 - MistralAI,mistralai,ACTIVE,true,4002,10005,170667,Unknown,,,2.50
+2026-11-24,magistral-small-latest,magistral-small-latest,Magistral Small 1.2 - MistralAI,mistralai,ACTIVE,true,1001,3002,170667,Unknown,,,3.00
+2026-11-24,ministral-14b-latest,ministral-14b-latest,Ministral 14B Latest - MistralAI,mistralai,ACTIVE,true,400,400,341333,December 2025,,,1.00
+2026-11-24,mistral-large-2512,mistral-large-2512,Mistral Large 3 - MistralAI,mistralai,ACTIVE,true,1001,3002,341333,Unknown,,,3.00
+2026-11-24,mistral-large-4,mistral-large-4,Mistral Large 4 - MistralAI,mistralai,ACTIVE,true,1401,4202,1333333,N/A,2026-11-19,,3.00
+2026-11-24,mistral-large-latest,mistral-large-latest,Mistral Large 2 - MistralAI,mistralai,ACTIVE,true,4002,12006,170667,Unknown,,,3.00
+2026-11-24,mistral-medium-3-5,mistral-medium-3-5,Mistral Medium 3.5 - MistralAI,mistralai,ACTIVE,true,3002,15008,341333,Unknown,,,5.00
+2026-11-24,mistral-medium-latest,mistral-medium-latest,Mistral Medium 3.1 - MistralAI,mistralai,ACTIVE,true,800,4002,170667,Unknown,,,5.00
+2026-11-24,mistral-small-2603,mistral-small-2603,Mistral Small 4 - MistralAI,mistralai,ACTIVE,true,300,1201,341333,Unknown,,,4.00
+2026-11-24,mistral-small-latest,mistral-small-latest,Mistral Small - MistralAI,mistralai,ACTIVE,true,200,600,42667,Unknown,,,3.00
+2026-11-24,open-mistral-nemo,open-mistral-nemo,Mistral Open Nemo - MistralAI,mistralai,ACTIVE,true,300,300,170667,Unknown,,,1.00
+2026-11-24,gpt-4.1,gpt-4.1,GPT-4.1 - OpenAI,openai,ACTIVE,true,4002,16008,1396768,Jun 2024,,2027-01-13,4.00
+2026-11-24,gpt-4.1-mini,gpt-4.1-mini,GPT-4.1 mini - OpenAI,openai,ACTIVE,true,800,3202,1396768,Jun 2024,,2027-01-13,4.00
+2026-11-24,gpt-4o,gpt-4o,GPT-4o - OpenAI,openai,ACTIVE,true,5003,20010,170667,October 2023,,2027-01-13,4.00
+2026-11-24,gpt-4o-mini,gpt-4o-mini,GPT-4o Mini - OpenAI,openai,ACTIVE,true,300,1201,170667,October 2023,,2027-01-13,4.00
+2026-11-24,gpt-5,gpt-5,GPT-5 - OpenAI,openai,ACTIVE,true,2501,20010,533333,September 2024,,2026-12-10,8.00
+2026-11-24,gpt-5-mini,gpt-5-mini,GPT-5 Mini - OpenAI,openai,ACTIVE,true,500,4002,533333,May 2024,,2026-12-09,8.00
+2026-11-24,gpt-5-nano,gpt-5-nano,GPT-5 Nano - OpenAI,openai,ACTIVE,true,100,800,533333,May 2024,,2026-12-09,8.00
+2026-11-24,gpt-5.1,gpt-5.1,GPT-5.1 - OpenAI,openai,ACTIVE,true,2501,20010,533333,Sep 2024,,2027-03-31,8.00
+2026-11-24,gpt-5.2,gpt-5.2,GPT-5.2 - OpenAI,openai,ACTIVE,true,3502,28014,533333,Aug 2025,,,8.00
+2026-11-24,gpt-5.2-pro,gpt-5.2-pro,GPT-5.2 Pro - OpenAI,openai,ACTIVE,true,42021,336168,533333,Aug 2025,,,8.00
+2026-11-24,gpt-5.3-codex,gpt-5.3-codex,GPT-5.3 Codex - OpenAI,openai,ACTIVE,true,3502,28014,533333,Aug 2025,,2027-03-31,8.00
+2026-11-24,gpt-5.4,gpt-5.4,GPT-5.4 - OpenAI,openai,ACTIVE,true,5003,30015,1400000,Aug 2025,,,6.00
+2026-11-24,gpt-5.4-mini,gpt-5.4-mini,GPT-5.4 Mini - OpenAI,openai,ACTIVE,true,1501,9005,533333,Aug 2025,,,6.00
+2026-11-24,gpt-5.4-nano,gpt-5.4-nano,GPT-5.4 Nano - OpenAI,openai,ACTIVE,true,400,2501,533333,Aug 2025,,2027-03-31,6.25
+2026-11-24,gpt-5.4-pro,gpt-5.4-pro,GPT-5.4 Pro - OpenAI,openai,ACTIVE,true,60030,360180,1400000,Aug 2025,,,6.00
+2026-11-24,gpt-5.5,gpt-5.5,GPT-5.5 - OpenAI,openai,ACTIVE,true,10005,60030,1400000,Dec 2025,,,6.00
+2026-11-24,gpt-5.5-pro,gpt-5.5-pro,GPT-5.5 Pro - OpenAI,openai,ACTIVE,true,60030,360180,1400000,Dec 2025,,,6.00
+2026-11-24,gpt-5.6-luna,gpt-5.6-luna,GPT-5.6 Luna - OpenAI,openai,ACTIVE,true,2001,12006,1400000,Feb 2026,,,6.00
+2026-11-24,gpt-5.6-sol,gpt-5.6-sol,GPT-5.6 Sol - OpenAI,openai,ACTIVE,true,10005,60030,1400000,Feb 2026,,,6.00
+2026-11-24,gpt-5.6-terra,gpt-5.6-terra,GPT-5.6 Terra - OpenAI,openai,ACTIVE,true,5003,30015,1400000,Feb 2026,,,6.00
+2026-11-24,gpt-6-astra,gpt-6-astra,GPT-6 Astra - OpenAI,openai,ACTIVE,true,20010,100050,1400000,Apr 2026,,,5.00
+2026-11-24,gpt-6-luna,gpt-6-luna,GPT-6 Luna - OpenAI,openai,ACTIVE,true,200,1001,1400000,May 2026,,,5.00
+2026-11-24,gpt-6-sol,gpt-6-sol,GPT-6 Sol - OpenAI,openai,ACTIVE,true,4002,20010,1400000,Apr 2026,,,5.00
+2026-11-24,gpt-6.1-sol,gpt-6.1-sol,GPT-6.1 Sol - OpenAI,openai,ACTIVE,true,4002,20010,1400000,"April 30, 2026",,,5.00
+2026-11-24,gpt-6.1-terra,gpt-6.1-terra,GPT-6.1 Terra - OpenAI,openai,ACTIVE,true,2001,10005,1400000,"June 1, 2026",2026-10-29,,5.00
+2026-11-24,gpt-6.2-astra,gpt-6.2-astra,GPT-6.2 Astra - OpenAI,openai,ACTIVE,true,16008,80040,1400000,"May 18, 2026",2026-11-20,,5.00
+2026-11-24,gpt-6.2-sol,gpt-6.2-sol,GPT-6.2 Sol - OpenAI,openai,ACTIVE,true,4002,20010,1400000,"Jun 01, 2026",2026-11-20,,5.00
+2026-11-24,gpt-image-2,gpt-image-2,GPT Image 2 - OpenAI,openai,ACTIVE,false,10005,60030,,N/A,2027-02-09,,6.00
+2026-11-24,gpt-image-2.5-flare,gpt-image-2.5-flare,GPT Image 2.5 Flare - OpenAI,openai,ACTIVE,false,10005,60030,,N/A,2026-10-15,,6.00
+2026-11-24,gpt-image-2.5-sunburst,gpt-image-2.5-sunburst,GPT Image 2.5 Sunburst - OpenAI,openai,ACTIVE,false,10005,60030,,N/A,2026-10-15,,6.00
+2026-11-24,o3,o3,o3 - OpenAI,openai,ACTIVE,true,4002,16008,266667,Unknown,,2026-12-09,4.00
+2026-11-24,o3-pro,o3-pro,o3 Pro - OpenAI,openai,ACTIVE,true,40020,160080,266667,Jun 2024,,2026-12-09,4.00
+2026-11-24,meta/muse-ember,meta/muse-ember,Muse Ember,openrouter,ACTIVE,true,200,1001,1398101,N/A,2026-11-16,,5.00
+2026-11-24,meta/muse-spark-1.1,meta/muse-spark-1.1,Muse Spark 1.1 - MetaAI,openrouter,ACTIVE,true,2501,8504,1398101,N/A,,,3.40
+2026-11-24,meta/muse-spark-1.2,meta/muse-spark-1.2,Muse Spark 1.2 - MetaAI,openrouter,ACTIVE,true,2501,8504,1398101,N/A,,,3.40
+2026-11-24,meta/muse-spark-1.3,meta/muse-spark-1.3,Muse Spark 1.3 - MetaAI,openrouter,ACTIVE,true,2501,8504,1398101,N/A,,,3.40
+2026-11-24,meta/muse-wonder,meta/muse-wonder,Muse Wonder - MetaAI,openrouter,ACTIVE,true,8004,40020,1398101,N/A,2026-10-16,,5.00
+2026-11-24,moonshotai/kimi-k2.6,moonshotai/kimi-k2.6,Kimi K2.6 -  Moonshot AI,openrouter,ACTIVE,true,1901,8004,349525,April 2026,,,4.21
+2026-11-24,moonshotai/kimi-k2.7-code,moonshotai/kimi-k2.7-code,Kimi K2.7 Code -  Moonshot AI,openrouter,ACTIVE,true,1901,8004,349525,June 2026,,,4.21
+2026-11-24,moonshotai/kimi-k3,moonshotai/kimi-k3,Kimi K3 -  Moonshot AI,openrouter,ACTIVE,true,6003,30015,1398101,July 2026,,,5.00
+2026-11-24,moonshotai/kimi-k3.1-pro,moonshotai/kimi-k3.1-pro,Kimi K3.1 Pro -  Moonshot AI,openrouter,ACTIVE,true,4002,20010,1398101,N/A,2026-10-29,,5.00
+2026-11-24,sonar,sonar,Perplexity,perplexity,ACTIVE,true,2001,2001,170667,November 2023,,,1.00
+2026-11-24,sonar-deep-research,sonar-deep-research,Perplexity [deep research],perplexity,ACTIVE,true,4002,16008,170667,November 2024,,,4.00
+2026-11-24,sonar-pro,sonar-pro,Perplexity [pro],perplexity,ACTIVE,true,6003,30015,266667,November 2023,,,5.00
+2026-11-24,sonar-reasoning-pro,sonar-reasoning-pro,Perplexity [reasoning pro],perplexity,ACTIVE,true,4002,16008,170667,November 2023,,,4.00
+2026-11-24,black-forest-labs/flux-2-dev,black-forest-labs/flux-2-dev,Flux 2 Dev - Black Forest Labs,replicate,ACTIVE,false,28014000,28014000,,Unknown,,,1.00
+2026-11-24,black-forest-labs/flux-2-flex,black-forest-labs/flux-2-flex,Flux 2 Flex - Black Forest Labs,replicate,ACTIVE,false,120060000,120060000,,Unknown,,,1.00
+2026-11-24,black-forest-labs/flux-2-klein-4b,black-forest-labs/flux-2-klein-4b,Flux 2 Klein 4B - Black Forest Labs,replicate,ACTIVE,false,2001000,20010000,,Unknown,,,10.00
+2026-11-24,black-forest-labs/flux-2-klein-9b,black-forest-labs/flux-2-klein-9b,Flux 2 Klein 9B - Black Forest Labs,replicate,ACTIVE,false,4002000,30015000,,Unknown,,,7.50
+2026-11-24,black-forest-labs/flux-2-max,black-forest-labs/flux-2-max,Flux 2 Max - Black Forest Labs,replicate,ACTIVE,false,60030000,60030000,,Unknown,,,1.00
+2026-11-24,black-forest-labs/flux-2-pro,black-forest-labs/flux-2-pro,Flux 2 Pro - Black Forest Labs,replicate,ACTIVE,false,30015000,30015000,,Unknown,,,1.00
+2026-11-24,meta/llama-4-maverick-instruct,meta/llama-4-maverick-instruct,LLaMA 4 Maverick Instruct - MetaAI,replicate,ACTIVE,true,1901,500,1333333,December 2023,,,0.26
+2026-11-24,meta/llama-4-scout-instruct,meta/llama-4-scout-instruct,LLaMA 4 Scout Instruct - MetaAI,replicate,DISABLED,true,1301,340,13333333,December 2023,,,0.26
+2026-11-24,meta/meta-llama-3-70b-instruct,meta/meta-llama-3-70b-instruct,LLaMA 3 70b - MetaAI,replicate,ACTIVE,true,1301,5503,10667,March 2023,,,4.23
+2026-11-24,openai/gpt-oss-120b,openai/gpt-oss-120b,GPT OSS 120b - OpenAI,replicate,ACTIVE,true,360,1441,174763,Jun 2024,,,4.00
+2026-11-24,openai/gpt-oss-20b,openai/gpt-oss-20b,GPT OSS 20b - OpenAI,replicate,ACTIVE,true,180,720,174763,Jun 2024,,,4.00
+2026-11-24,winstonai,winstonai,Winston AI,winstonai,ACTIVE,false,140070,0,0,Unknown,,,0.00
+2026-11-24,grok-4.3,grok-4.3,xAI - Grok 4.3,xai,ACTIVE,true,2501,5003,1333333,Unknown,,,2.00
+2026-11-24,grok-4.5,grok-4.5,xAI - Grok 4.5,xai,ACTIVE,true,4002,12006,666667,Unknown,,,3.00
+2026-11-24,grok-4.6,grok-4.6,xAI - Grok 4.6,xai,ACTIVE,true,4002,12006,666667,Unknown,,,3.00
+2026-11-24,grok-4.7,grok-4.7,xAI - Grok 4.7,xai,ACTIVE,true,4002,12006,666667,May 2026,,,3.00
+2026-11-24,glm-5,glm-5,GLM-5 - Z.AI,zai,ACTIVE,true,2001,6403,266667,Unknown,,,3.20
+2026-11-24,glm-5.1,glm-5.1,GLM-5.1 - Z.AI,zai,ACTIVE,true,2801,8804,266667,Unknown,,,3.14
+2026-11-24,glm-5.2,glm-5.2,GLM-5.2 - Z.AI,zai,ACTIVE,true,2801,8804,1333333,Unknown,,,3.14
+2026-11-24,glm-5.3,glm-5.3,GLM-5.3 - Z.AI,zai,ACTIVE,true,2801,8804,1333333,Unknown,,,3.14
+2026-11-24,glm-5.3-flash,glm-5.3-flash,GLM-5.3 Flash - Z.AI,zai,ACTIVE,true,300,1001,1333333,N/A,2026-11-16,,3.34
