@@ -1,0 +1,233 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1min.ai 模型點數追蹤</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: 左邊可排序的模型表，選一列後右邊（手機在下方）顯示點數歷史；底部是最近事件。
+   Color: 帶一點藍灰的中性色，單一 accent；漲價用紅、降價用綠（語意色，與 accent 分開）。 */
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --fg: #1b2330; --muted: #5d6877; --line: #dfe3e9; --row-hover: #eef1f6;
+  --accent: #1f5fbf; --accent-soft: #e3ecfa; --up: #b42318; --down: #0b7a43; --warn: #8a5a00; --warn-bg: #fff4d6;
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #12161d; --panel: #1a202a; --fg: #e5e9f0; --muted: #98a3b3; --line: #2b3441; --row-hover: #222b38;
+  --accent: #7fb0ff; --accent-soft: #1d2b44; --up: #ff8a7a; --down: #5fd08e; --warn: #f3c969; --warn-bg: #3a2f12; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #12161d; --panel: #1a202a; --fg: #e5e9f0; --muted: #98a3b3; --line: #2b3441; --row-hover: #222b38;
+  --accent: #7fb0ff; --accent-soft: #1d2b44; --up: #ff8a7a; --down: #5fd08e; --warn: #f3c969; --warn-bg: #3a2f12; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 14px; line-height: 1.5;
+  padding-block: 20px 48px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.wrap { max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h2 { font-size: 13px; font-weight: 600; margin: 0; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+.banner { background: var(--warn-bg); color: var(--warn); padding: 8px 12px; border-radius: 6px; font-size: 13px; }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
+.stats { display: flex; flex-wrap: wrap; gap: 4px 24px; color: var(--muted); font-size: 13px; }
+.stats b { color: var(--fg); font-family: var(--mono); font-weight: 500; font-size: 15px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; }
+input[type=search], select { font: inherit; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; min-width: 0; }
+input[type=search] { width: 220px; max-width: 100%; }
+label.chk { display: flex; gap: 6px; align-items: center; color: var(--muted); cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.main { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 820px) { .main { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+.tablewrap { overflow: auto; max-height: 620px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { padding: 7px 10px; text-align: left; white-space: nowrap; border-bottom: 1px solid var(--line); }
+th { position: sticky; top: 0; background: var(--panel); color: var(--muted); font-weight: 500; cursor: pointer; user-select: none; z-index: 1; }
+th[aria-sort] { color: var(--accent); }
+th.num, td.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--row-hover); }
+tbody tr[aria-selected=true] { background: var(--accent-soft); }
+td.id { font-family: var(--mono); font-size: 12.5px; }
+.tag { font-size: 11px; padding: 1px 6px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); margin-left: 6px; }
+.tag.bad { background: var(--warn-bg); color: var(--warn); }
+.detail { padding: 16px; display: flex; flex-direction: column; gap: 14px; position: sticky; top: 12px; }
+.detail h3 { margin: 0; font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.detail .sub { color: var(--muted); font-size: 12.5px; font-family: var(--mono); overflow-wrap: anywhere; }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 0; font-size: 13px; }
+.facts dt { color: var(--muted); } .facts dd { margin: 0; font-family: var(--mono); font-size: 12.5px; overflow-wrap: anywhere; }
+.chart-title { font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+svg { width: 100%; height: auto; display: block; overflow: visible; }
+svg text { fill: var(--muted); font-family: var(--mono); font-size: 10.5px; }
+svg .grid { stroke: var(--line); stroke-width: 1; }
+svg .ln { stroke: var(--accent); stroke-width: 2; fill: none; }
+svg .dot { fill: var(--accent); }
+svg text.val { fill: var(--fg); }
+.events { padding: 4px 0; }
+.ev { display: grid; grid-template-columns: 92px 150px minmax(0, 1fr); gap: 4px 12px; padding: 7px 14px; border-bottom: 1px solid var(--line); align-items: baseline; }
+.ev:last-child { border-bottom: 0; }
+.ev .d { color: var(--muted); font-family: var(--mono); font-size: 12.5px; }
+.ev .k { font-size: 12.5px; color: var(--muted); }
+.ev .m { font-family: var(--mono); font-size: 12.5px; overflow-wrap: anywhere; }
+.up { color: var(--up); } .down { color: var(--down); }
+@media (max-width: 560px) { .ev { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+.evbar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; justify-content: space-between; }
+.note { color: var(--muted); font-size: 12.5px; margin: 0; }
+.note a { color: var(--accent); }
+.empty { padding: 24px; color: var(--muted); }
+</style>
+
+<div class="wrap">
+  <div class="head">
+    <h1>1min.ai 模型點數追蹤</h1>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="controls">
+    <input type="search" id="q" placeholder="搜尋模型或名稱" aria-label="搜尋模型">
+    <select id="prov" aria-label="供應商"></select>
+    <label class="chk" for="chatonly"><input type="checkbox" id="chatonly" checked> 只看聊天模型</label>
+    <label class="chk" for="changed"><input type="checkbox" id="changed"> 只看有變動的</label>
+  </div>
+  <div class="main">
+    <div class="panel tablewrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+    <aside class="panel detail" id="detail" aria-live="polite"></aside>
+  </div>
+  <section class="evbar"><h2>最近事件</h2>
+    <select id="evtype" aria-label="事件類型"></select></section>
+  <div class="panel events" id="events"></div>
+  <p class="note">點數為 1min.ai 目錄的 one page 估算值（非官方公開定價），可能延遲或不準確。資料與欄位說明見 <a href="README.md">README</a>，原始檔在 <a href="data/">data/</a>。</p>
+</div>
+
+<script>
+(function () {
+  var LABEL = { added: "新增", removed: "移除", credits_changed: "點數", status_changed: "狀態", chat_flag_changed: "聊天旗標",
+    deprecation_changed: "停用日", context_changed: "上下文", cutoff_changed: "知識截止", name_changed: "名稱" };
+  var COLS = [["model_id", "模型", ""], ["provider", "供應商", ""], ["input_credits", "輸入", "num"], ["output_credits", "輸出", "num"],
+    ["ratio", "輸出/輸入", "num"], ["context_words", "上下文", "num"], ["delta", "變動", "num"]];
+  var $ = function (id) { return document.getElementById(id); };
+  var hist = [], events = [], dates = [], byModel = {}, latest = [], sel = null, sortKey = "provider", sortDir = 1;
+
+  function parseCSV(text) {
+    var rows = [], row = [], cell = "", q = false;
+    for (var i = 0; i < text.length; i++) {
+      var c = text[i];
+      if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ",") { row.push(cell); cell = ""; }
+      else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    var head = rows.shift();
+    return rows.map(function (r) { var o = {}; head.forEach(function (h, i) { o[h] = r[i]; }); return o; });
+  }
+  var num = function (v) { return v === "" || v == null ? null : Number(v); };
+  var fmt = function (v) { return v == null ? "" : v.toLocaleString("en-US"); };
+  var pct = function (a, b) { return a ? (b - a) / a * 100 : null; };
+  var sign = function (p) { return (p > 0 ? "+" : "") + p.toFixed(1) + "%"; };
+
+  Promise.all([fetch("data/history.csv").then(function (r) { return r.text(); }), fetch("data/events.csv").then(function (r) { return r.text(); })])
+    .then(function (t) { init(parseCSV(t[0]), parseCSV(t[1])); })
+    .catch(function () { $("detail").innerHTML = '<div class="empty">資料讀取失敗。</div>'; });
+
+  function init(h, e) {
+    hist = h; events = e;
+    h.forEach(function (r) {
+      ["input_credits", "output_credits", "context_words"].forEach(function (k) { r[k] = num(r[k]); });
+      r.unified_chat = r.unified_chat === "true";
+      (byModel[r.model_id] = byModel[r.model_id] || []).push(r);
+    });
+    dates = Array.from(new Set(h.map(function (r) { return r.date; }))).sort();
+    var last = dates[dates.length - 1], prev = dates[dates.length - 2];
+    latest = h.filter(function (r) { return r.date === last; });
+    latest.forEach(function (m) {
+      m.ratio = m.input_credits ? m.output_credits / m.input_credits : null;
+      var old = prev && byModel[m.model_id].filter(function (x) { return x.date === prev; })[0];
+      m.delta = old ? pct(old.input_credits, m.input_credits) : null;
+      m.isNew = !old;
+    });
+    var lastEv = events.filter(function (x) { return x.date === last; });
+    $("stats").innerHTML = "資料日期 <b>" + last + "</b>　模型 <b>" + latest.length + "</b>　聊天 <b>" +
+      latest.filter(function (m) { return m.unified_chat; }).length + "</b>　本次事件 <b>" + lastEv.length + "</b>";
+    var provs = Array.from(new Set(latest.map(function (m) { return m.provider || "（無）"; }))).sort();
+    $("prov").innerHTML = '<option value="">全部供應商</option>' + provs.map(function (p) { return "<option>" + p + "</option>"; }).join("");
+    var types = Array.from(new Set(events.map(function (x) { return x.event; })));
+    $("evtype").innerHTML = '<option value="">全部事件</option>' + types.map(function (t) { return '<option value="' + t + '">' + (LABEL[t] || t) + "</option>"; }).join("");
+    ["q", "prov", "chatonly", "changed"].forEach(function (id) { $(id).addEventListener("input", renderTable); });
+    $("evtype").addEventListener("input", renderEvents);
+    $("tbl").querySelector("thead").innerHTML = "<tr>" + COLS.map(function (c) {
+      return '<th class="' + c[2] + '" data-k="' + c[0] + '" tabindex="0">' + c[1] + "</th>"; }).join("") + "</tr>";
+    $("tbl").querySelector("thead").addEventListener("click", function (ev) {
+      var k = ev.target.getAttribute("data-k"); if (!k) return;
+      sortDir = sortKey === k ? -sortDir : 1; sortKey = k; renderTable();
+    });
+    $("tbl").querySelector("tbody").addEventListener("click", function (ev) {
+      var tr = ev.target.closest("tr"); if (tr) { sel = tr.getAttribute("data-id"); renderTable(); renderDetail(); }
+    });
+    sel = (latest.filter(function (m) { return m.unified_chat && m.delta; })[0] || latest[0]).model_id;
+    renderTable(); renderDetail(); renderEvents();
+  }
+
+  function renderTable() {
+    var q = $("q").value.trim().toLowerCase(), p = $("prov").value, chat = $("chatonly").checked, ch = $("changed").checked;
+    var rows = latest.filter(function (m) {
+      return (!chat || m.unified_chat) && (!p || (m.provider || "（無）") === p) && (!ch || m.delta || m.isNew) &&
+        (!q || (m.model_id + " " + m.name).toLowerCase().indexOf(q) >= 0);
+    });
+    rows.sort(function (a, b) {
+      var x = a[sortKey], y = b[sortKey];
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      return (x < y ? -1 : x > y ? 1 : a.model_id < b.model_id ? -1 : 1) * sortDir;
+    });
+    document.querySelectorAll("th[data-k]").forEach(function (th) {
+      if (th.getAttribute("data-k") === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
+    });
+    $("tbl").querySelector("tbody").innerHTML = rows.map(function (m) {
+      var d = m.isNew ? '<span class="tag">新</span>' : m.delta ? '<span class="' + (m.delta > 0 ? "up" : "down") + '">' + sign(m.delta) + "</span>" : "";
+      var tags = (m.unified_chat ? "" : '<span class="tag bad">非聊天</span>') + (m.status !== "ACTIVE" ? '<span class="tag bad">' + m.status + "</span>" : "");
+      return '<tr data-id="' + m.model_id + '"' + (m.model_id === sel ? ' aria-selected="true"' : "") + '><td class="id">' + m.model_id + tags + "</td><td>" +
+        (m.provider || "") + '</td><td class="num">' + fmt(m.input_credits) + '</td><td class="num">' + fmt(m.output_credits) + '</td><td class="num">' +
+        (m.ratio == null ? "" : m.ratio.toFixed(2)) + '</td><td class="num">' + fmt(m.context_words) + '</td><td class="num">' + d + "</td></tr>";
+    }).join("") || '<tr><td colspan="7" class="empty">沒有符合的模型</td></tr>';
+  }
+
+  function chart(title, key, rows) {
+    var W = 300, H = 120, L = 8, R = 8, T = 16, B = 22;
+    var vals = rows.map(function (r) { return r[key]; });
+    var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (lo === hi) { lo = lo * 0.9; hi = hi * 1.1 || 1; }
+    var pad = (hi - lo) * 0.15; lo -= pad; hi += pad;
+    var n = rows.length, x = function (i) { return n === 1 ? W / 2 : L + 30 + i * (W - L - R - 60) / (n - 1); };
+    var y = function (v) { return T + (hi - v) / (hi - lo) * (H - T - B); };
+    var s = '<div><div class="chart-title">' + title + '</div><svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="' + title + '">';
+    [0, 1, 2].forEach(function (i) { var gy = T + i * (H - T - B) / 2; s += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + gy + '" y2="' + gy + '"/>'; });
+    s += '<polyline class="ln" points="' + rows.map(function (r, i) { return x(i) + "," + y(r[key]); }).join(" ") + '"/>';
+    rows.forEach(function (r, i) {
+      var anchor = n === 1 ? "middle" : i === 0 ? "start" : i === n - 1 ? "end" : "middle";
+      var tx = n === 1 ? x(i) : i === 0 ? x(i) - 12 : i === n - 1 ? x(i) + 12 : x(i);
+      s += '<circle class="dot" cx="' + x(i) + '" cy="' + y(r[key]) + '" r="3.5"/><text class="val" x="' + tx + '" y="' + (y(r[key]) - 8) + '" text-anchor="' + anchor + '">' + fmt(r[key]) + "</text>";
+      s += '<text x="' + tx + '" y="' + (H - 6) + '" text-anchor="' + anchor + '">' + r.date.slice(2) + "</text>";
+    });
+    return s + "</svg></div>";
+  }
+
+  function renderDetail() {
+    var rows = byModel[sel]; if (!rows) return;
+    var m = rows[rows.length - 1];
+    var f = [["供應商", m.provider || "—"], ["狀態", m.status], ["上下文", m.context_words == null ? "—" : fmt(m.context_words) + " 字"],
+      ["知識截止", m.cutoff_date || "—"], ["發布", m.released_at || "—"], ["預定停用", m.deprecation_date || "—"], ["輸出/輸入", m.input_credits ? (m.output_credits / m.input_credits).toFixed(2) : "—"]];
+    $("detail").innerHTML = "<div><h3>" + m.name + '</h3><div class="sub">' + m.model_id + "</div></div>" +
+      chart("輸入點數", "input_credits", rows) + chart("輸出點數", "output_credits", rows) +
+      '<dl class="facts">' + f.map(function (r) { return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>"; }).join("") + "</dl>" +
+      (rows.length < 2 ? '<div class="chart-title">只有一次紀錄；之後每次更新會多一個點。</div>' : "");
+  }
+
+  function renderEvents() {
+    var t = $("evtype").value;
+    var list = events.filter(function (e) { return !t || e.event === t; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }).slice(0, 80);
+    $("events").innerHTML = list.map(function (e) {
+      var d = "";
+      if (e.event === "credits_changed") { var p = Number(e.pct); d = (e.field === "input_credits" ? "輸入 " : "輸出 ") + fmt(Number(e.old)) + " → " + fmt(Number(e.new)) + ' <span class="' + (p > 0 ? "up" : "down") + '">' + sign(p) + "</span>"; }
+      else if (e.field) d = e.field + "：" + (e.old || "—") + " → " + (e.new || "—");
+      return '<div class="ev"><span class="d">' + e.date + '</span><span class="k">' + (LABEL[e.event] || e.event) + '</span><span class="m">' + e.model_id + (d ? "　" + d : "") + "</span></div>";
+    }).join("") || '<div class="empty">沒有事件</div>';
+  }
+
+})();
+</script>
