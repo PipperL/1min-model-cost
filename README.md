@@ -1,10 +1,13 @@
 # 1min.ai 模型點數追蹤
 
+> **非官方資料 / Unofficial data**
+> 本 repo 是個人整理的 1min.ai 模型點數紀錄，與 1min.ai 及其營運公司無關，也未經其背書。
+> 點數為使用者在 App 中看到的「點數估算」（one page）數值，不是官方公開定價；資料可能延遲、錯誤或隨時變動，請以 1min.ai 官方畫面為準。
+> This repository is a personal record of model credit estimates shown in the 1min.ai app. It is not affiliated with or endorsed by 1min.ai. The figures may be delayed, inaccurate, or out of date; always refer to the official app.
+
 1min.ai 各模型的點數（輸入 / 輸出）、上下文長度、知識截止日與預定停用日，約每月更新一次，並記錄每次的變化。
 
 **線上檢視**：<https://pipperl.github.io/1min-model-cost/>（可搜尋、排序，點選模型看點數歷史曲線）
-
-**聲明**：點數來自 1min.ai 目錄的 *one page* 估算值，不是官方公開定價；資料可能延遲、不完整或不準確，使用前請以 1min.ai 的畫面為準。
 
 ## 檔案
 
