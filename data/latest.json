@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "date": "2026-11-24",
-  "generated_at": "2026-11-24T09:17:47Z",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:05:39Z",
   "counts": {
-    "models": 119,
-    "unified_chat": 105
+    "models": 122,
+    "unified_chat": 108
   },
   "models": [
     {
@@ -270,7 +270,7 @@
       "output_credits": 55028,
       "context_words": 266667,
       "cutoff_date": "Mar 2025",
-      "released_at": null,
+      "released_at": "2027-02-22",
       "deprecation_date": null
     },
     {
@@ -1268,6 +1268,20 @@
       "deprecation_date": null
     },
     {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "catalog_id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "provider": "openrouter",
+      "status": "ACTIVE",
+      "unified_chat": true,
+      "input_credits": 300,
+      "output_credits": 1201,
+      "context_words": 1398101,
+      "cutoff_date": "N/A",
+      "released_at": "2026-11-25",
+      "deprecation_date": null
+    },
+    {
       "model_id": "moonshotai/kimi-k2.6",
       "catalog_id": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6 -  Moonshot AI",
@@ -1321,6 +1335,34 @@
       "context_words": 1398101,
       "cutoff_date": "N/A",
       "released_at": "2026-10-29",
+      "deprecation_date": null
+    },
+    {
+      "model_id": "tencent/hy4-flash",
+      "catalog_id": "tencent/hy4-flash",
+      "name": "Hy4 Flash",
+      "provider": "openrouter",
+      "status": "ACTIVE",
+      "unified_chat": true,
+      "input_credits": 140,
+      "output_credits": 562,
+      "context_words": 1398101,
+      "cutoff_date": "N/A",
+      "released_at": "2026-11-25",
+      "deprecation_date": null
+    },
+    {
+      "model_id": "xiaomi/mimo-v2.6-flash",
+      "catalog_id": "xiaomi/mimo-v2.6-flash",
+      "name": "MiMo V2.6 Flash",
+      "provider": "openrouter",
+      "status": "ACTIVE",
+      "unified_chat": true,
+      "input_credits": 280,
+      "output_credits": 560,
+      "context_words": 1398101,
+      "cutoff_date": "N/A",
+      "released_at": "2026-11-25",
       "deprecation_date": null
     },
     {

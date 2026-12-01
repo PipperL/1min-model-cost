@@ -1,5 +1,13 @@
 # 變更紀錄
 
+## 2026-12-01
+
+### 新增
+
+- `minimax/minimax-m3.1-flash`（MiniMax M3.1 Flash）：輸入 300／輸出 1,201
+- `tencent/hy4-flash`（Hy4 Flash）：輸入 140／輸出 562
+- `xiaomi/mimo-v2.6-flash`（MiMo V2.6 Flash）：輸入 280／輸出 560
+
 ## 2026-11-24
 
 ### 新增

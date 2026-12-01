@@ -1,6 +1,6 @@
 # 模型點數表
 
-資料日期：2026-11-24　共 105 個聊天模型。
+資料日期：2026-12-01　共 108 個聊天模型。
 點數為 1min.ai 目錄的 one page 估算值（非官方公開定價），可能延遲或不準確。
 
 | API_model | AI 模型 | 輸入 | 輸出 | 上下文長度（字數） | 知識截止日期 |
@@ -88,10 +88,13 @@
 | meta/muse-spark-1.2 | Muse Spark 1.2 - MetaAI | 2,501 | 8,504 | 1,398,101 | N/A |
 | meta/muse-spark-1.3 | Muse Spark 1.3 - MetaAI | 2,501 | 8,504 | 1,398,101 | N/A |
 | meta/muse-wonder | Muse Wonder - MetaAI | 8,004 | 40,020 | 1,398,101 | N/A |
+| minimax/minimax-m3.1-flash | MiniMax M3.1 Flash | 300 | 1,201 | 1,398,101 | N/A |
 | moonshotai/kimi-k2.6 | Kimi K2.6 -  Moonshot AI | 1,901 | 8,004 | 349,525 | April 2026 |
 | moonshotai/kimi-k2.7-code | Kimi K2.7 Code -  Moonshot AI | 1,901 | 8,004 | 349,525 | June 2026 |
 | moonshotai/kimi-k3 | Kimi K3 -  Moonshot AI | 6,003 | 30,015 | 1,398,101 | July 2026 |
 | moonshotai/kimi-k3.1-pro | Kimi K3.1 Pro -  Moonshot AI | 4,002 | 20,010 | 1,398,101 | N/A |
+| tencent/hy4-flash | Hy4 Flash | 140 | 562 | 1,398,101 | N/A |
+| xiaomi/mimo-v2.6-flash | MiMo V2.6 Flash | 280 | 560 | 1,398,101 | N/A |
 | sonar | Perplexity | 2,001 | 2,001 | 170,667 | November 2023 |
 | sonar-deep-research | Perplexity [deep research] | 4,002 | 16,008 | 170,667 | November 2024 |
 | sonar-pro | Perplexity [pro] | 6,003 | 30,015 | 266,667 | November 2023 |

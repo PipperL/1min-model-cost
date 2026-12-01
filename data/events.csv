@@ -124,3 +124,6 @@ date,model_id,event,field,old,new,pct
 2026-11-24,qwen3.8-max,added,,,,
 2026-11-24,qwen4-max,added,,,,
 2026-11-24,winstonai,added,,,,
+2026-12-01,minimax/minimax-m3.1-flash,added,,,,
+2026-12-01,tencent/hy4-flash,added,,,,
+2026-12-01,xiaomi/mimo-v2.6-flash,added,,,,
